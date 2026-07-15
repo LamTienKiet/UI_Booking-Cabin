@@ -1,0 +1,699 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+    <link rel="icon" href="images/logo.webp" type="image/x-icon" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Welcome | The Wild Oasis</title>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="fixed z-10 w-full left-0 top-0 px-8 py-5">
+        <div class="container">
+          <div class="flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-4">
+              <img
+                class="w-[50px] h-[50px]"
+                src="images/logo.webp"
+                alt="Logo"
+              />
+              <span class="text-xl font-semibold text-[#d4dee7]"
+                >The Wild Oasis</span
+              >
+            </a>
+
+            <nav class="">
+              <ul class="flex items-center gap-10">
+                <li>
+                  <a
+                    class="hover:text-[#d2af84] transition-colors text-xl text-[#d2af84]"
+                    href="#"
+                    >Home</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="hover:text-[#d2af84] transition-colors text-xl"
+                    href="#"
+                    >Cabins</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="hover:text-[#d2af84] transition-colors text-xl"
+                    href="#"
+                    >About</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="hover:text-[#d2af84] transition-colors text-xl"
+                    href="#"
+                    >Guest area</a
+                  >
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="h-screen relative">
+          <img
+            class="h-full w-full"
+            src="images/img_hero.webp"
+            alt="bg-themes"
+          />
+
+          <div
+            class="absolute w-full text-center top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2"
+          >
+            <h1 class="text-8xl">Welcome to paradise.</h1>
+            <button
+              class="cursor-pointer bg-[#c69963] text-[18px] text-[#2c3d4f] hover:bg-[#b78343] transition-all duration-300 font-semibold px-8 py-5 mt-6"
+            >
+              Explore luxury cabins
+            </button>
+          </div>
+        </section>
+
+        <section class="pt-24 pb-24 relative">
+          <div class="container">
+            <div
+              class="z-10 flex-col lg:flex-row flex lg:items-center gap-10 justify-between"
+            >
+              <div class="max-w-[640px] flex-1">
+                <div class="flex gap-12">
+                  <div class="flex gap-2 items-baseline">
+                    <span class="text-7xl">5</span>
+                    <span class="text-2xl">stars</span>
+                  </div>
+
+                  <div class="flex gap-2 items-baseline">
+                    <span class="text-7xl">8</span>
+                    <span class="text-2xl">cabins</span>
+                  </div>
+                </div>
+                <p class="text-3xl mt-10">
+                  Our hotel is located in the heart of the New Forrest. A five
+                  stars lifestyle surrounded by the forest.
+                </p>
+                <button
+                  class="text-sm cursor-pointer hover:border-white transition-all duration-200 mt-16 border-b pb-2 border-[#2c3d4f]"
+                >
+                  MORE ABOUT US
+                </button>
+              </div>
+              <div>
+                <img
+                  class="w-[442px] h-[500px] rounded-tl-4xl rounded-br-4xl"
+                  src="./images/intro-2.webp"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="hidden lg:flex justify-end -mt-36">
+              <img src="./images/intro-1.webp" alt="" />
+            </div>
+          </div>
+        </section>
+
+        <section class="py-10 lg:py-20">
+          <div class="container">
+            <div class="flex items-center justify-between">
+              <h2 class="uppercase text-4xl lg:text-5xl font-bold">
+                CABINS AVAILABILITY
+              </h2>
+              <button
+                class="hidden md:block uppercase cursor-pointer px-4 py-3 border hover:border-[#c69963] transition-all duration-200 border-[#2c3d4f]cursor-pointer hover:bg-[#c69963]"
+              >
+                All cabins
+              </button>
+            </div>
+
+            <ul
+              class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 mt-10"
+            >
+              <li>
+                <div>
+                  <div><img src="./images/cabin001.webp" alt="" /></div>
+                  <div>
+                    <h3 class="text-3xl mt-4">CABIN 001</h3>
+                    <div class="flex gap-12 mt-5">
+                      <div class="flex gap-2">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="20"
+                          height="20"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          class="lucide lucide-bed-double"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"
+                          ></path>
+                          <path
+                            d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"
+                          ></path>
+                          <path d="M12 4v6"></path>
+                          <path d="M2 18h20"></path>
+                        </svg>
+                        <span>1 King Bed</span>
+                      </div>
+                      <div class="flex gap-2">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="20"
+                          height="20"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          class="lucide lucide-users"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"
+                          ></path>
+                          <path d="M16 3.128a4 4 0 0 1 0 7.744"></path>
+                          <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                          <circle cx="9" cy="7" r="4"></circle>
+                        </svg>
+                        <span>Max 2 Guests</span>
+                      </div>
+                    </div>
+                    <p class="text-[18px] mt-4">SEE DETAIL</p>
+
+                    <div
+                      class="flex justify-between items-center mt-4 pt-4 border-t border-[#2c3d4f]"
+                    >
+                      <div class="flex flex-col">
+                        <span>Start from</span>
+                        <span>
+                          <span class="text-2xl">$450 </span> / night
+                        </span>
+                      </div>
+                      <button
+                        class="uppercase px-4 py-3 border hover:border-[#c69963] transition-all duration-200 border-[#2c3d4f] cursor-pointer hover:bg-[#c69963]"
+                      >
+                        CHECK AVAILABILITY
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <div><img src="./images/cabin001.webp" alt="" /></div>
+                  <div>
+                    <h3 class="text-3xl mt-4">CABIN 002</h3>
+                    <div class="flex gap-12 mt-5">
+                      <div class="flex gap-2">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="20"
+                          height="20"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          class="lucide lucide-bed-double"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"
+                          ></path>
+                          <path
+                            d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"
+                          ></path>
+                          <path d="M12 4v6"></path>
+                          <path d="M2 18h20"></path>
+                        </svg>
+                        <span>1 King Bed</span>
+                      </div>
+                      <div class="flex gap-2">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="20"
+                          height="20"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          class="lucide lucide-users"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"
+                          ></path>
+                          <path d="M16 3.128a4 4 0 0 1 0 7.744"></path>
+                          <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                          <circle cx="9" cy="7" r="4"></circle>
+                        </svg>
+                        <span>Max 2 Guests</span>
+                      </div>
+                    </div>
+                    <p class="text-[18px] mt-4">SEE DETAIL</p>
+
+                    <div
+                      class="flex justify-between items-center mt-4 pt-4 border-t border-[#2c3d4f]"
+                    >
+                      <div class="flex flex-col">
+                        <span>Start from</span>
+                        <span>
+                          <span class="text-2xl">$450 </span> / night
+                        </span>
+                      </div>
+                      <button
+                        class="uppercase px-4 py-3 border hover:border-[#c69963] transition-all duration-200 border-[#2c3d4f] cursor-pointer hover:bg-[#c69963]"
+                      >
+                        CHECK AVAILABILITY
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <div><img src="./images/cabin001.webp" alt="" /></div>
+                  <div>
+                    <h3 class="text-3xl mt-4">CABIN 003</h3>
+                    <div class="flex gap-12 mt-5">
+                      <div class="flex gap-2">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="20"
+                          height="20"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          class="lucide lucide-bed-double"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"
+                          ></path>
+                          <path
+                            d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"
+                          ></path>
+                          <path d="M12 4v6"></path>
+                          <path d="M2 18h20"></path>
+                        </svg>
+                        <span>1 King Bed</span>
+                      </div>
+                      <div class="flex gap-2">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="20"
+                          height="20"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          class="lucide lucide-users"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"
+                          ></path>
+                          <path d="M16 3.128a4 4 0 0 1 0 7.744"></path>
+                          <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                          <circle cx="9" cy="7" r="4"></circle>
+                        </svg>
+                        <span>Max 2 Guests</span>
+                      </div>
+                    </div>
+                    <p class="text-[18px] mt-4">SEE DETAIL</p>
+
+                    <div
+                      class="flex justify-between items-center mt-4 pt-4 border-t border-[#2c3d4f]"
+                    >
+                      <div class="flex flex-col">
+                        <span>Start from</span>
+                        <span>
+                          <span class="text-2xl">$450 </span> / night
+                        </span>
+                      </div>
+                      <button
+                        class="uppercase px-4 py-3 border hover:border-[#c69963] transition-all duration-200 border-[#2c3d4f] cursor-pointer hover:bg-[#c69963]"
+                      >
+                        CHECK AVAILABILITY
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+
+            <div class="text-center mt-14">
+              <button
+                class="md:hidden uppercase cursor-pointer px-4 py-3 border hover:border-[#c69963] transition-all duration-200 border-[#2c3d4f]cursor-pointer hover:bg-[#c69963]"
+              >
+                All cabins
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-10 lg:py-20">
+          <div class="container">
+            <div class="text-center">
+              <h2 class="text-4xl lg:text-5xl font-bold">HOTEL FACILITIES</h2>
+              <p class="text-xl mt-8">
+                Enjoy modern comforts including Wi-Fi, gym, spa, and an outdoor
+                pool. From fine <br />
+                dining to a tennis court, every facility is designed to elevate
+                your stay.
+              </p>
+            </div>
+
+            <ul
+              class="flex max-w-5xl mx-auto justify-center flex-wrap gap-x-36 gap-y-8 mt-20"
+            >
+              <li class="flex flex-col gap-4 items-center">
+                <img
+                  class="size-[60px] invert"
+                  src="./images/car.webp"
+                  alt=""
+                />
+                <span class="text-[18px] font-medium">Parking</span>
+              </li>
+              <li class="flex flex-col gap-4 items-center">
+                <img
+                  class="size-[60px] invert"
+                  src="./images/breakfast.webp"
+                  alt=""
+                />
+                <span class="text-[18px] font-medium">Breakfast</span>
+              </li>
+              <li class="flex flex-col gap-4 items-center">
+                <img
+                  class="size-[60px] invert"
+                  src="./images/gym.webp"
+                  alt=""
+                />
+                <span class="text-[18px] font-medium">Gym</span>
+              </li>
+              <li class="flex flex-col gap-4 items-center">
+                <img
+                  class="size-[60px] invert"
+                  src="./images/pool.webp"
+                  alt=""
+                />
+                <span class="text-[18px] font-medium">Swimming Pool</span>
+              </li>
+              <li class="flex flex-col gap-4 items-center">
+                <img
+                  class="size-[60px] invert"
+                  src="./images/safe.webp"
+                  alt=""
+                />
+                <span class="text-[18px] font-medium">Safe</span>
+              </li>
+              <li class="flex flex-col gap-4 items-center">
+                <img
+                  class="size-[60px] invert"
+                  src="./images/spa.webp"
+                  alt=""
+                />
+                <span class="text-[18px] font-medium">Spa</span>
+              </li>
+              <li class="flex flex-col gap-4 items-center">
+                <img
+                  class="size-[60px] invert"
+                  src="./images/wifi.webp"
+                  alt=""
+                />
+                <span class="text-[18px] font-medium">Wifi</span>
+              </li>
+              <li class="flex flex-col gap-4 items-center">
+                <img
+                  class="size-[60px] invert"
+                  src="./images/workspace.webp"
+                  alt=""
+                />
+                <span class="text-[18px] font-medium">Workplace</span>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="py-10 lg:py-20">
+          <div class="container">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-center">
+              <div class="h-[500px] relative">
+                <div
+                  class="absolute uppercase bottom-5 left-5 text-xl px-4 py-1 bg-[#2c3d4f] text-center tracking-wide"
+                >
+                  Restaurant
+                </div>
+                <img
+                  class="h-full w-full object-cover"
+                  src="./images/restaurant.webp"
+                  alt=""
+                />
+              </div>
+              <div class="h-[572px] flex flex-col gap-4 justify-center">
+                <div class="relative">
+                  <img
+                    class="h-[270px] w-full object-cover"
+                    src="./images/tennis.webp"
+                    alt=""
+                  />
+                  <div
+                    class="absolute uppercase bottom-5 left-5 text-xl px-4 py-1 bg-[#2c3d4f] text-center tracking-wide"
+                  >
+                    TENNIS COURT
+                  </div>
+                </div>
+                <div class="relative">
+                  <img
+                    class="h-[270px] w-full object-cover"
+                    src="./images/spool.webp"
+                    alt=""
+                  />
+                  <div
+                    class="absolute uppercase bottom-5 left-5 text-xl px-4 py-1 bg-[#2c3d4f] text-center tracking-wide"
+                  >
+                    SWIMMING POOL
+                  </div>
+                </div>
+              </div>
+              <div class="h-[500px] relative">
+                <img
+                  class="h-full object-cover"
+                  src="./images/hspa.webp"
+                  alt=""
+                />
+                <div
+                  class="absolute uppercase bottom-5 left-5 text-xl px-4 py-1 bg-[#2c3d4f] text-center tracking-wide"
+                >
+                  SPA
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-10 lg:py-20">
+          <div class="container">
+            <div>
+              <div class="text-center">
+                <h2 class="text-5xl font-bold">UPCOMING EVENTS</h2>
+              </div>
+            </div>
+              <ul
+              class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 mt-10"
+            >
+              <li>  
+                <div>
+                  <div class="h-[250px]"><img class="h-full w-full object-cover" src="./images/sharing.webp" alt="" /></div>
+                  <div>
+                    <h3 class="text-3xl mt-4 uppercase">Sharing is Caring</h3>
+                    <div class="flex gap-12 mt-5">
+                      <div class="flex gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path><path d="M8 14h.01"></path><path d="M12 14h.01"></path><path d="M16 14h.01"></path><path d="M8 18h.01"></path><path d="M12 18h.01"></path><path d="M16 18h.01"></path></svg>
+                        <span>12 November 2025</span>
+                      </div>
+                      <div class="flex gap-2">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock3 lucide-clock-3" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16.5 12"></polyline></svg>
+                        <span>3:00 - 5:00 PM</span>
+                      </div>
+                    </div>
+                    <span class="text-[18px] mt-4 pb-1 inline-block border-b border-[#2c3d4f]">SEE DETAIL</span>
+
+
+                   
+                </div>
+              </li>
+                 <li>  
+                <div>
+                  <div class="h-[250px]"><img class="h-full w-full object-cover" src="./images/dinner.webp" alt="" /></div>
+                  <div>
+                    <h3 class="text-3xl mt-4 uppercase">Romantic Dinner</h3>
+                    <div class="flex gap-12 mt-5">
+                      <div class="flex gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path><path d="M8 14h.01"></path><path d="M12 14h.01"></path><path d="M16 14h.01"></path><path d="M8 18h.01"></path><path d="M12 18h.01"></path><path d="M16 18h.01"></path></svg>
+                        <span>11 December 2025 </span>
+                      </div>
+                      
+                      <div class="flex gap-2">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock3 lucide-clock-3" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16.5 12"></polyline></svg>
+                        <span>8:00  - 11:00 PM</span>
+                      </div>
+                    </div>
+                    <span class="text-[18px] mt-4 pb-1 inline-block border-b border-[#2c3d4f]">SEE DETAIL</span>
+
+                   
+                </div>
+              </li>
+            
+                 <li>  
+                <div>
+                  <div class="h-[250px]"><img class="h-full w-full object-cover" src="./images/newyear.webp" alt="" /></div>
+                  <div>
+                    <h3 class="text-3xl mt-4 uppercase">Party New Year Eve</h3>
+                    <div class="flex gap-12 mt-5">
+                      <div class="flex gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path><path d="M8 14h.01"></path><path d="M12 14h.01"></path><path d="M16 14h.01"></path><path d="M8 18h.01"></path><path d="M12 18h.01"></path><path d="M16 18h.01"></path></svg>
+                        <span>31 December 2025</span>
+                      </div>
+                      <div class="flex gap-2">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock3 lucide-clock-3" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16.5 12"></polyline></svg>
+                        <span>10:00 PM - 1:00 AM</span>
+                      </div>
+                    </div>
+                    <span class="text-[18px] mt-4 pb-1 inline-block border-b border-[#2c3d4f]">SEE DETAIL</span>
+
+
+                   
+                </div>
+              </li>
+            
+            
+            </ul>
+          </div>
+        </section>
+
+        <section class="py-10 lg:py-20">
+          <div class="container">
+            <h2 class="text-5xl font-bold text-center ">FAQ</h2>
+            <div class="flex flex-col gap-5 mt-8 max-w-3xl mx-auto">
+              <div class="border border-[#2c3d4f]">
+              <button class="w-full flex cursor-pointer justify-between items-center p-4 font-semibold text-left">
+                <span class="md:text-xl">What time is check-in and check-out?</span>
+                <span class="text-xl">+</span>
+              </button>
+            </div>
+            <div class="border border-[#2c3d4f]">
+              <button class="w-full flex cursor-pointer justify-between items-center p-4 font-semibold text-left">
+                <span class="md:text-xl">Is breakfast included in the room rate?</span>
+                <span class="text-xl">+</span>
+              </button>
+            </div>
+             <div class="border border-[#2c3d4f]">
+              <button class="w-full flex cursor-pointer justify-between items-center p-4 font-semibold text-left">
+                <span class="md:text-xl">Do you offer airport shuttle service?</span>
+                <span class="text-xl">+</span>
+              </button>
+            </div>
+             <div class="border border-[#2c3d4f]">
+              <button class="w-full flex cursor-pointer justify-between items-center p-4 font-semibold text-left">
+                <span class="md:text-xl">Can I cancel my reservation for free?</span>
+                <span class="text-xl">+</span>
+              </button>
+            </div>
+            
+            </div>
+          </div>
+        </section>
+
+        <section class="py-10 lg:py-20">
+          <div class="container">
+            <div class="text-center">
+              <h2 class="text-5xl font-bold text-center">NEWSLETTER</h2>
+            <p class="text-xl mt-8">Subscribe to the newsletter to get updates on news and promotions!</p>
+            </div>
+            <div class="flex justify-center mt-8 gap-4" >
+              <div class="h-[50px]">
+                <input type="text" class="px-4 py-3 focus:outline-0 focus:border-[#c69963] w-[350px] duration-300 border border-[#2c3d4f]" placeholder="Email Address" >
+              </div>
+               <button
+                        class="flex items-center gap-4 px-4 py-3  border hover:border-[#c69963] transition-all duration-200 border-[#2c3d4f] cursor-pointer hover:bg-[#c69963]"
+                      >
+                        <span>Subscribe</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg>
+                      </button>
+            </div>
+          </div>
+        </section>
+
+        
+      </main>
+      <footer class="container">
+        <div class="flex bg-[#1b2631] p-12">
+          <div class="flex-1 gap-6 flex flex-col">
+            <div class="flex gap-4 items-center">
+              <img class="size-[50px]" src="images/logo.webp" alt="">
+              <span class="text-3xl font-semibold text-[#c69963]">TWO</span>
+            </div>
+            <div class="flex items-center gap-4"><a href="https://www.facebook.com/share/1BVNiyEY6c/?mibextid=wwXIfr" target="_blank" rel="noreferrer"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 512 512" class="hover:text-blue-600 transition duration-200 cursor-pointer" height="22" width="22" xmlns="http://www.w3.org/2000/svg"><path d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z"></path></svg></a><a href="https://www.instagram.com/fissheeesh/" target="_blank" rel="noreferrer"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" class="hover:text-pink-600 transition duration-200 cursor-pointer" height="22" width="22" xmlns="http://www.w3.org/2000/svg"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg></a><a href="https://www.tiktok.com/@syp_11602?_t=ZS-8wxYfKckcqm&amp;_r=1" target="_blank" rel="noreferrer"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" class="hover:text-black transition duration-200 cursor-pointer" height="22" width="22" xmlns="http://www.w3.org/2000/svg"><path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"></path></svg></a><a href="https://www.linkedin.com/in/syp-dev/"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" class="hover:text-blue-500 transition duration-200 cursor-pointer" height="22" width="22" xmlns="http://www.w3.org/2000/svg"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"></path></svg></a></div>
+            <span class="px-4 py-2 bg-[#2c3d4f] text-center font-semibold w-fit">USD</span>
+            <div class="flex items-center gap-6"><a class="hover:text-accent-500 transition duration-200" href="/privacy">Privacy</a><a class="hover:text-accent-500 transition duration-200" href="/legal-notice">Legal Notice</a></div>
+          </div>
+          <div class="flex-1">
+            <div class="">
+              <h2 class="text-xl font-semibold mb-5">Contact</h2>
+              <ul class="flex flex-col gap-4">
+                <li>T: +66-9-147-9581</li>
+                <li>E: thewildoasis.co</li>
+                <li>F: +09-441-860-441</li>
+              </ul>
+            </div>
+          </div>
+          <div class="flex-1">
+            <div class="">
+              <h2 class="text-xl font-semibold mb-5">Hotel Address</h2>
+              <ul class="flex flex-col gap-4">
+                <li>Via delle Dolomiti, 45</li>
+                <li>39030 Cortina d’Ampezzo (BZ)</li>
+                <li>South Tyrol, Italy</li>
+              </ul>
+            </div>
+          </div>
+          <div class="flex-1 flex flex-col">
+            <div class="flex flex-col gap-2 items-center">
+              <img src="images/award.webp" alt="">
+              <img class="w-[150px]" src="images/card.webp" alt="">
+            </div>
+            <span class="mt-auto">Copyright © <!-- -->2026<!-- --> The Wild Oasis.</span>
+            
+          </div>
+          
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
